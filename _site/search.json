@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jenny Chen",
+    "section": "",
+    "text": "St. Olaf College | Northfield, MN\nBachelor of Arts in Statistics and Data Science & Computer Science (Expected 2029)\n- GPA: 3.60 - Relevant Coursework: Data Science 1 & 2, Data Structures (C++), Principles of Computer Science, Elementary Linear Algebra"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Jenny Chen",
+    "section": "",
+    "text": "St. Olaf College | Northfield, MN\nBachelor of Arts in Statistics and Data Science & Computer Science (Expected 2029)\n- GPA: 3.60 - Relevant Coursework: Data Science 1 & 2, Data Structures (C++), Principles of Computer Science, Elementary Linear Algebra"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Jenny Chen",
+    "section": "Skills",
+    "text": "Skills\nProgramming Languages: - R (tidyverse, tidytext, ggplot2, plotly, leaflet, sf) - Python (basic data analysis) - C++ (data structures, algorithm efficiency) - SQL (querying, joining)\nData Science Techniques: - Text mining & sentiment analysis - Geospatial mapping (choropleth maps, leaflet) - Web scraping & regular expressions (regex) - Simulation & iteration - Version control (Git/GitHub)\nTools: - Quarto, RStudio, GitHub"
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Jenny Chen",
+    "section": "Projects",
+    "text": "Projects\n\nUS State Choropleth Maps\nSDS 264 Data Science 2 (Mini-Project 3) | Live Demo\n\nCreated static (ggplot2) and interactive (leaflet) choropleth maps for 48 US states\nMapped numeric variable (traffic fatality rates) and categorical variable (region / Cook PVI)\nCleaned and merged data from poliscidata package and US Census Bureau\nEnabled hover tooltips for each state\n\n\n\nText Analysis of Obama Tweets\nSDS 264 Data Science 2 (Mini-Project 1) | Live Demo\n\nAnalyzed 4,339 tweets from Barack and Michelle Obama using tidytext\nCompared attention to sports, climate, and diplomacy; performed sentiment analysis (bing lexicon)\nUsed TF-IDF to identify characteristic words for each topic"
+  },
+  {
+    "objectID": "index.html#leadership-activities",
+    "href": "index.html#leadership-activities",
+    "title": "Jenny Chen",
+    "section": "Leadership & Activities",
+    "text": "Leadership & Activities\nDrama Club Vice President & Actress | Beijing 101 High School\n2022–2025\n- Co-founded “The Fourth Wall” drama club; produced three plays as actress and playwright\nDubbing Club Founder & President | Beijing 101 High School\n2021–2025\n- Founded “Polly Voice” club with 80+ dubbing clips and one full film dub produced\n- Organized campus-wide dubbing contest; taught dubbing at local primary school\nChoir – Soprano II | Beijing 101 High School & St. Olaf College\n2022–present\n- HARMONY A Cappella Choir (high school); Manitou Singers (college)\nTutor for Visually Impaired Children | Compassionate Reading Club\n2021–2024\n- Tutored English weekly to visually impaired children"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  }
+]

@@ -1,11 +1,71 @@
 ---
-title: "jenny-cv"
+title: "Jenny Chen"
+format:
+  pdf:
+    toc: true
+    toc-depth: 2
+    papersize: letter
+editor_options:
+  chunk_output_type: console
 ---
 
-This is a Quarto website.
+## Education
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+**St. Olaf College** | Northfield, MN  
+*Bachelor of Arts in Statistics and Data Science & Computer Science* (Expected 2029)  
+- GPA: 3.60
+- Relevant Coursework: Data Science 1 & 2, Data Structures (C++), Principles of Computer Science, Elementary Linear Algebra
 
-```{r}
-1 + 1
-```
+## Skills
+
+**Programming Languages:**
+- R (tidyverse, tidytext, ggplot2, plotly, leaflet, sf)
+- Python (basic data analysis)
+- C++ (data structures, algorithm efficiency)
+- SQL (querying, joining)
+
+**Data Science Techniques:**
+- Text mining & sentiment analysis
+- Geospatial mapping (choropleth maps, leaflet)
+- Web scraping & regular expressions (regex)
+- Simulation & iteration
+- Version control (Git/GitHub)
+
+**Tools:**
+- Quarto, RStudio, GitHub
+
+## Projects
+
+### US State Choropleth Maps
+*SDS 264 Data Science 2 (Mini-Project 3)* | [Live Demo](https://Jenny77qq.github.io/map.html)
+
+- Created static (ggplot2) and interactive (leaflet) choropleth maps for 48 US states
+- Mapped numeric variable (traffic fatality rates) and categorical variable (region / Cook PVI)
+- Cleaned and merged data from poliscidata package and US Census Bureau
+- Enabled hover tooltips for each state
+
+### Text Analysis of Obama Tweets
+*SDS 264 Data Science 2 (Mini-Project 1)* | [Live Demo](https://Jenny77qq.github.io/text_analysis.html)
+
+- Analyzed 4,339 tweets from Barack and Michelle Obama using tidytext
+- Compared attention to sports, climate, and diplomacy; performed sentiment analysis (bing lexicon)
+- Used TF-IDF to identify characteristic words for each topic
+
+## Leadership & Activities
+
+**Drama Club Vice President & Actress** | Beijing 101 High School  
+*2022–2025*  
+- Co-founded "The Fourth Wall" drama club; produced three plays as actress and playwright
+
+**Dubbing Club Founder & President** | Beijing 101 High School  
+*2021–2025*  
+- Founded "Polly Voice" club with 80+ dubbing clips and one full film dub produced  
+- Organized campus-wide dubbing contest; taught dubbing at local primary school
+
+**Choir – Soprano II** | Beijing 101 High School & St. Olaf College  
+*2022–present*  
+- HARMONY A Cappella Choir (high school); Manitou Singers (college)
+
+**Tutor for Visually Impaired Children** | Compassionate Reading Club  
+*2021–2024*  
+- Tutored English weekly to visually impaired children
